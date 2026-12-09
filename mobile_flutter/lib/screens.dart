@@ -193,6 +193,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   void dispose() { name.dispose(); email.dispose(); password.dispose(); super.dispose(); }
   Future<void> submit() async {
+    if (busy) return;
     if (!form.currentState!.validate()) return;
     setState(() => busy = true);
     try {
@@ -246,6 +247,7 @@ class _ProductEditorState extends State<ProductEditor> {
   @override
   void dispose() { for (final controller in [name, description, price, stock, image]) { controller.dispose(); } super.dispose(); }
   Future<void> save() async {
+    if (busy) return;
     if (!form.currentState!.validate() || category == null) return;
     setState(() => busy = true);
     try {
@@ -341,6 +343,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
   @override
   void dispose() { for (final c in [name, phone, address, message, promo]) { c.dispose(); } super.dispose(); }
   Future<void> submit() async {
+    if (busy) return;
     if (!form.currentState!.validate()) return;
     setState(() => busy = true);
     try {
