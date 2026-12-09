@@ -1,0 +1,13 @@
+Dart синтаксисін тексеру. --output=none: бастапқы файлдар өзгертілмеді; Changed форматтау ұсынысын білдіреді. Flutter analyze/test бөлек орындалады.
+
+Dart SDK version: 3.14.2 (stable) (Tue Dec 1 00:07:37 2026 -0800) on "windows_x64"
+Changed mobile_flutter\lib\api.dart
+Changed mobile_flutter\lib\main.dart
+Changed mobile_flutter\lib\models.dart
+Changed mobile_flutter\lib\screens.dart
+Changed mobile_flutter\lib\store.dart
+Changed mobile_flutter\test\api_test.dart
+Changed mobile_flutter\test\models_test.dart
+Changed mobile_flutter\test\store_test.dart
+Changed mobile_flutter\test\widget_test.dart
+Formatted 9 files (9 changed) in 0.07 seconds.

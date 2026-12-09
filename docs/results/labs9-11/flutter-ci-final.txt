@@ -1,0 +1,77 @@
+Source: https://github.com/kenzebalnr-ux/FlowerShop/actions/runs/48279516344
+Commit: 018f4b62cd3311924ec34cc3b001a8ff5e462a18
+Date: 2026-12-09 UTC
+Flutter: 3.50.2 stable
+Analyze: PASS; 0 errors, 0 warnings, 5 informational deprecation notices, --no-fatal-infos.
+Tests: 28 PASS (12 model/validation, 8 API including HTTP error paths, 4 store/persistence, 4 Widget tests).
+Web release build: PASS; Built build/web in33.9s.
+Native Android/iOS and physical device tests: NOT EXECUTED.
+The following are authenticated GitHub Actions job log excerpts. Explicit bash pipefail propagates command failures before tee.
+
+Run flutter analyze --no-pub --no-fatal-infos 2>&1 | tee analysis-results.txt
+2026-12-09T10:17:53.4218609Z [36;1mflutter analyze --no-pub --no-fatal-infos 2>&1 | tee analysis-results.txt[0m
+2026-12-09T10:17:53.4251259Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-09T10:17:53.4251604Z env:
+2026-12-09T10:17:53.4251900Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:17:53.4252303Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:17:53.4252580Z ##[endgroup]
+2026-12-09T10:18:00.0376372Z Analyzing mobile_flutter...                                     
+2026-12-09T10:18:00.0384885Z 
+2026-12-09T10:18:00.0432210Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:1:1 • deprecated_member_use
+2026-12-09T10:18:00.0435078Z    info • 'GlobalMaterialLocalizations' is deprecated and shouldn't be used. Use GlobalMaterialLocalizations from package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:24:36 • deprecated_member_use
+2026-12-09T10:18:00.0438598Z    info • 'GlobalCupertinoLocalizations' is deprecated and shouldn't be used. Use GlobalCupertinoLocalizations from package:cupertino_ui/cupertino_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:25:44 • deprecated_member_use
+2026-12-09T10:18:00.0441208Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/screens.dart:1:1 • deprecated_member_use
+2026-12-09T10:18:00.0443563Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • test/widget_test.dart:1:1 • deprecated_member_use
+2026-12-09T10:18:00.0447210Z 
+2026-12-09T10:18:00.0516946Z 5 issues found. (ran in 6.1s)
+2026-12-09T10:18:00.0678397Z ##[group]Run flutter test --no-pub --coverage --reporter expanded 2>&1 | tee test-results.txt
+2026-12-09T10:18:00.0679101Z [36;1mflutter test --no-pub --coverage --reporter expanded 2>&1 | tee test-results.txt[0m
+2026-12-09T10:18:00.0712541Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-09T10:18:00.0712894Z env:
+2026-12-09T10:18:00.0713197Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:18:00.0713595Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:18:00.0713853Z ##[endgroup]
+2026-12-09T10:18:01.8987892Z 00:00 +0: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart
+2026-12-09T10:18:10.3854308Z 00:00 +0: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:10.5006123Z 00:00 +1: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:10.5063622Z 00:00 +2: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:10.5137117Z 00:00 +3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:10.5201747Z 00:00 +4: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8073449Z 00:01 +5: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8144982Z 00:01 +6: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8306131Z 00:01 +7: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8363475Z 00:01 +8: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8402887Z 00:01 +9: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8443429Z 00:01 +10: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8478863Z 00:01 +11: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:11.8517054Z 00:01 +12: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: негізгі навигация төрт бөлімді ашады
+2026-12-09T10:18:12.1146082Z 00:01 +13: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: кіру формасы бос деректерді қабылдамайды
+2026-12-09T10:18:12.3239270Z 00:01 +14: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: клиент әкімші формасын қолдана алмайды
+2026-12-09T10:18:12.3547913Z 00:01 +15: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: әкімші формасы атау және баға қатесін көрсетеді
+2026-12-09T10:18:13.1746586Z 00:02 +16: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы электрондық пошта дұрыс және қате пішімдері
+2026-12-09T10:18:13.1926541Z 00:02 +17: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы құпиясөз әріп пен санды және 8 таңбаны талап етеді
+2026-12-09T10:18:13.1948902Z 00:02 +18: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы атаудың бос және шекаралық мәндері
+2026-12-09T10:18:13.1971336Z 00:02 +19: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы баға оң бүтін сан болуы қажет
+2026-12-09T10:18:13.2000109Z 00:02 +20: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы қойма саны теріс болмауы қажет
+2026-12-09T10:18:13.2020473Z 00:02 +21: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы телефон тек 10–15 саннан тұрады
+2026-12-09T10:18:13.2055544Z 00:02 +22: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы сурет URL тек HTTPS қабылдайды
+2026-12-09T10:18:13.2078127Z 00:02 +23: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы GUL10 жеңілдігі және ақылы жеткізу
+2026-12-09T10:18:13.2108615Z 00:02 +24: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы тегін жеткізу шекарасы жеңілдіктен кейін есептеледі
+2026-12-09T10:18:13.2127230Z 00:02 +25: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы алып кету тегін және сома бүтін теңгемен есептеледі
+2026-12-09T10:18:13.2145036Z 00:02 +26: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы теріс баға және жалған промокод қабылданбайды
+2026-12-09T10:18:13.2174331Z 00:02 +27: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Product JSON round trip деректерді сақтайды
+2026-12-09T10:18:13.7767213Z 00:03 +28: All tests passed!
+2026-12-09T10:18:13.8682817Z ##[group]Run flutter build web --release --no-pub --base-href /flutter/
+2026-12-09T10:18:13.8683556Z [36;1mflutter build web --release --no-pub --base-href /flutter/[0m
+2026-12-09T10:18:13.8716826Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-09T10:18:13.8717183Z env:
+2026-12-09T10:18:13.8717486Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:18:13.8717889Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:18:13.8718158Z ##[endgroup]
+2026-12-09T10:18:47.0131590Z Compiling lib/main.dart for the Web...                          
+2026-12-09T10:18:47.0143226Z Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag. See docs for more info: https://docs.flutter.dev/platform-integration/web/wasm
+2026-12-09T10:18:47.0149477Z Use --no-wasm-dry-run to disable these warnings.
+2026-12-09T10:18:47.6278154Z Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 5596 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+2026-12-09T10:18:47.9986176Z Compiling lib/main.dart for the Web...                             33.9s
+2026-12-09T10:18:47.9991482Z ✓ Built build/web
+2026-12-09T10:18:48.0159438Z ##[group]

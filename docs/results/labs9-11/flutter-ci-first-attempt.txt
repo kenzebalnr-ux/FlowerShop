@@ -1,0 +1,319 @@
+Source: https://github.com/kenzebalnr-ux/FlowerShop/actions/runs/48276948464
+Initial attempt: compiler failure caused by Category import ambiguity. A successful step status was misleading because tee masked the exit code; explicit bash pipefail added for follow-up.
+
+Run flutter analyze --no-pub 2>&1 | tee analysis-results.txt
+2026-12-09T10:03:05.5705292Z [36;1mflutter analyze --no-pub 2>&1 | tee analysis-results.txt[0m
+2026-12-09T10:03:05.5740198Z shell: /usr/bin/bash -e {0}
+2026-12-09T10:03:05.5740459Z env:
+2026-12-09T10:03:05.5740774Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:03:05.5741177Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:03:05.5741456Z ##[endgroup]
+2026-12-09T10:03:12.6094787Z Analyzing mobile_flutter...                                     
+2026-12-09T10:03:12.6101255Z 
+2026-12-09T10:03:12.6153315Z   error • The name 'Category' is defined in the libraries 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart (via package:flutter/foundation.dart)'. Try using 'as prefix' for one of the import directives, or hiding the name from all but one of the imports • lib/api.dart:54:15 • ambiguous_import
+2026-12-09T10:03:12.6158216Z   error • The name 'Category' is defined in the libraries 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart (via package:flutter/foundation.dart)'. Try using 'as prefix' for one of the import directives, or hiding the name from all but one of the imports • lib/api.dart:55:20 • ambiguous_import
+2026-12-09T10:03:12.6162450Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:1:1 • deprecated_member_use
+2026-12-09T10:03:12.6166461Z    info • 'GlobalMaterialLocalizations' is deprecated and shouldn't be used. Use GlobalMaterialLocalizations from package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:24:36 • deprecated_member_use
+2026-12-09T10:03:12.6171029Z    info • 'GlobalCupertinoLocalizations' is deprecated and shouldn't be used. Use GlobalCupertinoLocalizations from package:cupertino_ui/cupertino_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/main.dart:25:44 • deprecated_member_use
+2026-12-09T10:03:12.6175096Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • lib/screens.dart:1:1 • deprecated_member_use
+2026-12-09T10:03:12.6178745Z   error • The property 'name' can't be unconditionally accessed because the receiver can be 'null'. Try making the access conditional (using '?.') or adding a null check to the target ('!') • lib/screens.dart:117:25 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6181140Z   error • The operator 'id' can't be unconditionally invoked because the receiver can be 'null'. Try adding a null check to the target ('!') • lib/screens.dart:117:56 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6182732Z   error • The property 'id' can't be unconditionally accessed because the receiver can be 'null'. Try making the access conditional (using '?.') or adding a null check to the target ('!') • lib/screens.dart:117:107 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6184418Z   error • The property 'id' can't be unconditionally accessed because the receiver can be 'null'. Try making the access conditional (using '?.') or adding a null check to the target ('!') • lib/screens.dart:285:77 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6186117Z   error • The property 'name' can't be unconditionally accessed because the receiver can be 'null'. Try making the access conditional (using '?.') or adding a null check to the target ('!') • lib/screens.dart:285:95 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6190536Z   error • The name 'Category' is defined in the libraries 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart (via package:flutter/foundation.dart)'. Try using 'as prefix' for one of the import directives, or hiding the name from all but one of the imports • lib/store.dart:13:8 • ambiguous_import
+2026-12-09T10:03:12.6194322Z   error • The method 'toJson' can't be unconditionally invoked because the receiver can be 'null'. Try making the call conditional (using '?.') or adding a null check to the target ('!') • lib/store.dart:45:95 • unchecked_use_of_nullable_value
+2026-12-09T10:03:12.6198179Z   error • The name 'Category' is defined in the libraries 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart (via package:flutter/foundation.dart)'. Try using 'as prefix' for one of the import directives, or hiding the name from all but one of the imports • lib/store.dart:58:23 • ambiguous_import
+2026-12-09T10:03:12.6203211Z    info • 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement • test/widget_test.dart:1:1 • deprecated_member_use
+2026-12-09T10:03:12.6205173Z 
+2026-12-09T10:03:12.6261755Z 15 issues found. (ran in 6.5s)
+2026-12-09T10:03:12.6392649Z ##[group]Run flutter test --no-pub --coverage --reporter expanded 2>&1 | tee test-results.txt
+2026-12-09T10:03:12.6393813Z [36;1mflutter test --no-pub --coverage --reporter expanded 2>&1 | tee test-results.txt[0m
+2026-12-09T10:03:12.6437378Z shell: /usr/bin/bash -e {0}
+2026-12-09T10:03:12.6437769Z env:
+2026-12-09T10:03:12.6438260Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:03:12.6439095Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:03:12.6439531Z ##[endgroup]
+2026-12-09T10:03:14.5488157Z 00:00 +0: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart
+2026-12-09T10:03:15.9661254Z lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:15.9662724Z import 'models.dart';
+2026-12-09T10:03:15.9663469Z ^^^^^^^^
+2026-12-09T10:03:15.9664830Z lib/store.dart:6:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:15.9666224Z import 'models.dart';
+2026-12-09T10:03:15.9666785Z ^^^^^^^^
+2026-12-09T10:03:17.4644881Z lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:17.4646682Z     .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:17.4647711Z                    ^^^^^^^^
+2026-12-09T10:03:17.4700922Z lib/screens.dart:117:25: Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4703888Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4704749Z Try correcting the name to the name of an existing getter, or defining a getter or field named 'name'.
+2026-12-09T10:03:17.4705968Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:17.4706852Z                         ^^^^
+2026-12-09T10:03:17.4707709Z lib/screens.dart:117:56: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4713385Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4714833Z Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:17.4716280Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:17.4717508Z                                                        ^^
+2026-12-09T10:03:17.4718401Z lib/screens.dart:117:107: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4719135Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4719594Z Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:17.4720279Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:17.4720828Z                                                                                           ^^
+2026-12-09T10:03:17.4750002Z lib/screens.dart:285:77: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4751486Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4752314Z Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:17.4754453Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:17.4755730Z                                                                             ^^
+2026-12-09T10:03:17.4756948Z lib/screens.dart:285:95: Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4757964Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4759359Z Try correcting the name to the name of an existing getter, or defining a getter or field named 'name'.
+2026-12-09T10:03:17.4761021Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:17.4762073Z                                                                                           ^^^^
+2026-12-09T10:03:17.4763383Z lib/screens.dart:285:103: Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<DropdownMenuItem<int>>?'.
+2026-12-09T10:03:17.4764306Z  - 'List' is from 'dart:core'.
+2026-12-09T10:03:17.4765090Z  - 'DropdownMenuItem' is from 'package:flutter/src/material/dropdown.dart' ('/opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter/packages/flutter/lib/src/material/dropdown.dart').
+2026-12-09T10:03:17.4766096Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:17.4766638Z                                                                                           ^
+2026-12-09T10:03:17.4809709Z lib/store.dart:58:23: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:17.4811561Z           .map((c) => Category.fromJson(Map<String, dynamic>.from(c as Map))).toList();
+2026-12-09T10:03:17.4812474Z                       ^^^^^^^^
+2026-12-09T10:03:17.4815727Z lib/store.dart:45:95: Error: The method 'toJson' isn't defined for the type 'Object?'.
+2026-12-09T10:03:17.4816552Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:17.4817393Z Try correcting the name to the name of an existing method, or defining a method named 'toJson'.
+2026-12-09T10:03:17.4818968Z       await preferences.setString('flowershop.categories', jsonEncode(categories.map((c) => c.toJson()).toList()));
+2026-12-09T10:03:17.4820092Z                                                                                           ^^^^^^
+2026-12-09T10:03:22.5386786Z 00:00 +0 -1: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart [E]
+2026-12-09T10:03:22.5395868Z   Failed to load "/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart":
+2026-12-09T10:03:22.5398184Z   Compilation failed for testPath=/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:22.5400407Z   import 'models.dart';
+2026-12-09T10:03:22.5400831Z   ^^^^^^^^
+2026-12-09T10:03:22.5401862Z   lib/store.dart:6:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:22.5403073Z   import 'models.dart';
+2026-12-09T10:03:22.5403453Z   ^^^^^^^^
+2026-12-09T10:03:22.5404493Z   lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:22.5405970Z       .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:22.5406739Z                      ^^^^^^^^
+2026-12-09T10:03:22.5407441Z   lib/screens.dart:117:25: Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5408245Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5409286Z   Try correcting the name to the name of an existing getter, or defining a getter or field named 'name'.
+2026-12-09T10:03:22.5410525Z             label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:22.5411722Z                           ^^^^
+2026-12-09T10:03:22.5412409Z   lib/screens.dart:117:56: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5413154Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5413995Z   Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:22.5415500Z             label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:22.5416440Z                                                          ^^
+2026-12-09T10:03:22.5417238Z   lib/screens.dart:117:107: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5417908Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5419072Z   Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:22.5420214Z             label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:22.5421118Z                                                                                                             ^^
+2026-12-09T10:03:22.5421927Z   lib/screens.dart:285:77: Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5422595Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5423305Z   Try correcting the name to the name of an existing getter, or defining a getter or field named 'id'.
+2026-12-09T10:03:22.5424441Z           items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:22.5425331Z                                                                               ^^
+2026-12-09T10:03:22.5426091Z   lib/screens.dart:285:95: Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5426819Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5427536Z   Try correcting the name to the name of an existing getter, or defining a getter or field named 'name'.
+2026-12-09T10:03:22.5428903Z           items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:22.5429828Z                                                                                                 ^^^^
+2026-12-09T10:03:22.5431010Z   lib/screens.dart:285:103: Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<DropdownMenuItem<int>>?'.
+2026-12-09T10:03:22.5432088Z    - 'List' is from 'dart:core'.
+2026-12-09T10:03:22.5433441Z    - 'DropdownMenuItem' is from 'package:flutter/src/material/dropdown.dart' ('/opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter/packages/flutter/lib/src/material/dropdown.dart').
+2026-12-09T10:03:22.5435204Z           items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:22.5436234Z                                                                                                         ^
+2026-12-09T10:03:22.5437440Z   lib/store.dart:58:23: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:22.5438946Z             .map((c) => Category.fromJson(Map<String, dynamic>.from(c as Map))).toList();
+2026-12-09T10:03:22.5439366Z                         ^^^^^^^^
+2026-12-09T10:03:22.5439755Z   lib/store.dart:45:95: Error: The method 'toJson' isn't defined for the type 'Object?'.
+2026-12-09T10:03:22.5440178Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:22.5440600Z   Try correcting the name to the name of an existing method, or defining a method named 'toJson'.
+2026-12-09T10:03:22.5441300Z         await preferences.setString('flowershop.categories', jsonEncode(categories.map((c) => c.toJson()).toList()));
+2026-12-09T10:03:22.5441904Z                                                                                                 ^^^^^^
+2026-12-09T10:03:22.5442554Z   .
+2026-12-09T10:03:22.5824529Z   Error: The Dart compiler exited unexpectedly.
+2026-12-09T10:03:22.5884009Z   package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+2026-12-09T10:03:22.5884989Z   package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+2026-12-09T10:03:22.5885642Z   dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+2026-12-09T10:03:22.5886953Z   dart:async/future_impl.dart 990:13               Future._propagateToListeners
+2026-12-09T10:03:22.5887544Z   dart:async/future_impl.dart 874:9                Future._propagateToListeners
+2026-12-09T10:03:22.5888044Z   dart:async/future_impl.dart 732:5                Future._completeWithValue
+2026-12-09T10:03:22.5888847Z   dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+2026-12-09T10:03:22.5889357Z   dart:async/zone.dart 474:14                      Zone.runGuarded
+2026-12-09T10:03:22.5889822Z   dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+2026-12-09T10:03:22.5890288Z   dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+2026-12-09T10:03:22.5890725Z   dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+2026-12-09T10:03:22.5891228Z   dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+2026-12-09T10:03:22.5891773Z   dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+2026-12-09T10:03:22.5892161Z   
+2026-12-09T10:03:23.8139164Z lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:23.8143009Z import 'models.dart';
+2026-12-09T10:03:23.8143364Z ^^^^^^^^
+2026-12-09T10:03:23.8144149Z lib/store.dart:6:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:23.8145061Z import 'models.dart';
+2026-12-09T10:03:23.8145327Z ^^^^^^^^
+2026-12-09T10:03:25.0679124Z lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:25.0680584Z     .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:25.0681304Z                    ^^^^^^^^
+2026-12-09T10:03:25.0702433Z lib/store.dart:58:23: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:25.0708952Z           .map((c) => Category.fromJson(Map<String, dynamic>.from(c as Map))).toList();
+2026-12-09T10:03:25.0711413Z                       ^^^^^^^^
+2026-12-09T10:03:25.0712122Z lib/store.dart:45:95: Error: The method 'toJson' isn't defined for the type 'Object?'.
+2026-12-09T10:03:25.0712839Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:25.0713363Z Try correcting the name to the name of an existing method, or defining a method named 'toJson'.
+2026-12-09T10:03:25.0714264Z       await preferences.setString('flowershop.categories', jsonEncode(categories.map((c) => c.toJson()).toList()));
+2026-12-09T10:03:25.0714980Z                                                                                           ^^^^^^
+2026-12-09T10:03:29.6454940Z 00:00 +0 -2: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/store_test.dart [E]
+2026-12-09T10:03:29.6470105Z   Failed to load "/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/store_test.dart":
+2026-12-09T10:03:29.6472420Z   Compilation failed for testPath=/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/store_test.dart: lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:29.6474286Z   import 'models.dart';
+2026-12-09T10:03:29.6474648Z   ^^^^^^^^
+2026-12-09T10:03:29.6475960Z   lib/store.dart:6:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:29.6477058Z   import 'models.dart';
+2026-12-09T10:03:29.6477424Z   ^^^^^^^^
+2026-12-09T10:03:29.6478079Z   lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:29.6479440Z       .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:29.6480183Z                      ^^^^^^^^
+2026-12-09T10:03:29.6480815Z   lib/store.dart:58:23: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:29.6481591Z             .map((c) => Category.fromJson(Map<String, dynamic>.from(c as Map))).toList();
+2026-12-09T10:03:29.6481973Z                         ^^^^^^^^
+2026-12-09T10:03:29.6482344Z   lib/store.dart:45:95: Error: The method 'toJson' isn't defined for the type 'Object?'.
+2026-12-09T10:03:29.6482757Z    - 'Object' is from 'dart:core'.
+2026-12-09T10:03:29.6483177Z   Try correcting the name to the name of an existing method, or defining a method named 'toJson'.
+2026-12-09T10:03:29.6483868Z         await preferences.setString('flowershop.categories', jsonEncode(categories.map((c) => c.toJson()).toList()));
+2026-12-09T10:03:29.6484449Z                                                                                                 ^^^^^^
+2026-12-09T10:03:29.6484767Z   .
+2026-12-09T10:03:29.6900775Z 00:00 +0 -2: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart [E]
+2026-12-09T10:03:29.6902033Z   Error: The Dart compiler exited unexpectedly.
+2026-12-09T10:03:29.6919023Z   package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+2026-12-09T10:03:29.6919921Z   package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+2026-12-09T10:03:29.6920992Z   dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+2026-12-09T10:03:29.6921933Z   dart:async/future_impl.dart 990:13               Future._propagateToListeners
+2026-12-09T10:03:29.6922761Z   dart:async/future_impl.dart 874:9                Future._propagateToListeners
+2026-12-09T10:03:29.6923528Z   dart:async/future_impl.dart 732:5                Future._completeWithValue
+2026-12-09T10:03:29.6924343Z   dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+2026-12-09T10:03:29.6925127Z   dart:async/zone.dart 474:14                      Zone.runGuarded
+2026-12-09T10:03:29.6925873Z   dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+2026-12-09T10:03:29.6926595Z   dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+2026-12-09T10:03:29.6927296Z   dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+2026-12-09T10:03:29.6928147Z   dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+2026-12-09T10:03:29.6929451Z   dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+2026-12-09T10:03:29.6930108Z   
+2026-12-09T10:03:30.8346870Z lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:30.8348173Z import 'models.dart';
+2026-12-09T10:03:30.8348829Z ^^^^^^^^
+2026-12-09T10:03:32.1611312Z lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:32.1613690Z     .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:32.1614880Z                    ^^^^^^^^
+2026-12-09T10:03:36.7440003Z 00:00 +0 -3: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/api_test.dart [E]
+2026-12-09T10:03:36.7441145Z   Failed to load "/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/api_test.dart":
+2026-12-09T10:03:36.7442765Z   Compilation failed for testPath=/home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/api_test.dart: lib/api.dart:5:1: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:36.7443888Z   import 'models.dart';
+2026-12-09T10:03:36.7444123Z   ^^^^^^^^
+2026-12-09T10:03:36.7444865Z   lib/api.dart:55:20: Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:36.7445745Z       .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:36.7446208Z                      ^^^^^^^^
+2026-12-09T10:03:36.7458975Z   .
+2026-12-09T10:03:36.7969463Z 00:00 +0 -3: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart [E]
+2026-12-09T10:03:36.7970618Z   Error: The Dart compiler exited unexpectedly.
+2026-12-09T10:03:36.7983729Z   package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+2026-12-09T10:03:36.7984659Z   package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+2026-12-09T10:03:36.7985730Z   dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+2026-12-09T10:03:36.7986708Z   dart:async/future_impl.dart 990:13               Future._propagateToListeners
+2026-12-09T10:03:36.7987572Z   dart:async/future_impl.dart 874:9                Future._propagateToListeners
+2026-12-09T10:03:36.7988221Z   dart:async/future_impl.dart 732:5                Future._completeWithValue
+2026-12-09T10:03:36.7989320Z   dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+2026-12-09T10:03:36.7989863Z   dart:async/zone.dart 474:14                      Zone.runGuarded
+2026-12-09T10:03:36.7990748Z   dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+2026-12-09T10:03:36.7991323Z   dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+2026-12-09T10:03:36.7992051Z   dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+2026-12-09T10:03:36.7992721Z   dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+2026-12-09T10:03:36.7993335Z   dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+2026-12-09T10:03:36.7993922Z   
+2026-12-09T10:03:44.1494600Z 00:00 +0 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы электрондық пошта дұрыс және қате пішімдері
+2026-12-09T10:03:44.1708671Z 00:00 +1 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы құпиясөз әріп пен санды және 8 таңбаны талап етеді
+2026-12-09T10:03:44.1732410Z 00:00 +2 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы атаудың бос және шекаралық мәндері
+2026-12-09T10:03:44.1754256Z 00:00 +3 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы баға оң бүтін сан болуы қажет
+2026-12-09T10:03:44.1782977Z 00:00 +4 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы қойма саны теріс болмауы қажет
+2026-12-09T10:03:44.1804856Z 00:00 +5 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы телефон тек 10–15 саннан тұрады
+2026-12-09T10:03:44.1843133Z 00:00 +6 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Енгізу валидациясы сурет URL тек HTTPS қабылдайды
+2026-12-09T10:03:44.1877347Z 00:00 +7 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы GUL10 жеңілдігі және ақылы жеткізу
+2026-12-09T10:03:44.1907034Z 00:00 +8 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы тегін жеткізу шекарасы жеңілдіктен кейін есептеледі
+2026-12-09T10:03:44.1926062Z 00:00 +9 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы алып кету тегін және сома бүтін теңгемен есептеледі
+2026-12-09T10:03:44.1944301Z 00:00 +10 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Тапсырыс сомасы теріс баға және жалған промокод қабылданбайды
+2026-12-09T10:03:44.1975374Z 00:00 +11 -3: /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/models_test.dart: Product JSON round trip деректерді сақтайды
+2026-12-09T10:03:44.7385871Z 00:00 +12 -3: Some tests failed.
+2026-12-09T10:03:44.7393761Z 
+2026-12-09T10:03:44.7394703Z Failing tests:
+2026-12-09T10:03:44.7395608Z   /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/api_test.dart: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/api_test.dart
+2026-12-09T10:03:44.7397021Z   /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/store_test.dart: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/store_test.dart
+2026-12-09T10:03:44.7398667Z   /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart: loading /home/runner/work/FlowerShop/FlowerShop/mobile_flutter/test/widget_test.dart
+2026-12-09T10:03:44.8277204Z ##[group]Run flutter build web --release --no-pub --base-href /flutter/
+2026-12-09T10:03:44.8277778Z [36;1mflutter build web --release --no-pub --base-href /flutter/[0m
+2026-12-09T10:03:44.8311938Z shell: /usr/bin/bash -e {0}
+2026-12-09T10:03:44.8312202Z env:
+2026-12-09T10:03:44.8312517Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter
+2026-12-09T10:03:44.8312920Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-09T10:03:44.8313177Z ##[endgroup]
+2026-12-09T10:03:54.9061141Z Compiling lib/main.dart for the Web...                          
+2026-12-09T10:03:54.9071452Z lib/api.dart:5:1:
+2026-12-09T10:03:54.9072530Z Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:54.9073615Z import 'models.dart';
+2026-12-09T10:03:54.9074041Z ^^^^^^^^
+2026-12-09T10:03:54.9074364Z lib/store.dart:6:1:
+2026-12-09T10:03:54.9075429Z Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:54.9076569Z import 'models.dart';
+2026-12-09T10:03:54.9076951Z ^^^^^^^^
+2026-12-09T10:03:54.9077280Z lib/api.dart:55:20:
+2026-12-09T10:03:54.9078252Z Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:54.9079835Z     .map((item) => Category.fromJson(Map<String, dynamic>.from(item as Map))).toList();
+2026-12-09T10:03:54.9080601Z                    ^^^^^^^^
+2026-12-09T10:03:54.9081030Z lib/screens.dart:117:25:
+2026-12-09T10:03:54.9081547Z Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9082189Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9083043Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:54.9083923Z                         ^^^^
+2026-12-09T10:03:54.9084338Z lib/screens.dart:117:56:
+2026-12-09T10:03:54.9084876Z Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9085498Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9086331Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:54.9087240Z                                                        ^^
+2026-12-09T10:03:54.9087756Z lib/screens.dart:117:107:
+2026-12-09T10:03:54.9088296Z Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9089163Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9089958Z           label: Text(c.name), selected: category == c.id, onSelected: (_) => setState(() => category = c.id)))),
+2026-12-09T10:03:54.9090798Z                                                                                           ^^
+2026-12-09T10:03:54.9091988Z lib/screens.dart:285:77:
+2026-12-09T10:03:54.9092531Z Error: The getter 'id' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9093142Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9093966Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:54.9094920Z                                                                             ^^
+2026-12-09T10:03:54.9095507Z lib/screens.dart:285:95:
+2026-12-09T10:03:54.9095943Z Error: The getter 'name' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9096301Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9096784Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:54.9097325Z                                                                                           ^^^^
+2026-12-09T10:03:54.9097653Z lib/screens.dart:285:103:
+2026-12-09T10:03:54.9098117Z Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<DropdownMenuItem<int>>?'.
+2026-12-09T10:03:54.9098910Z  - 'List' is from 'dart:core'.
+2026-12-09T10:03:54.9099956Z  - 'DropdownMenuItem' is from 'package:flutter/src/material/dropdown.dart' ('/opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter/packages/flutter/lib/src/material/dropdown.dart').
+2026-12-09T10:03:54.9100982Z         items: widget.store.categories.map((c) => DropdownMenuItem(value: c.id, child: Text(c.name))).toList(),
+2026-12-09T10:03:54.9101526Z                                                                                           ^
+2026-12-09T10:03:54.9101857Z lib/store.dart:58:23:
+2026-12-09T10:03:54.9102395Z Error: 'Category' is imported from both 'package:flowershop_mobile/models.dart' and 'package:flutter/src/foundation/annotations.dart'.
+2026-12-09T10:03:54.9103105Z           .map((c) => Category.fromJson(Map<String, dynamic>.from(c as Map))).toList();
+2026-12-09T10:03:54.9103486Z                       ^^^^^^^^
+2026-12-09T10:03:54.9103715Z lib/store.dart:45:95:
+2026-12-09T10:03:54.9104005Z Error: The method 'toJson' isn't defined for the type 'Object?'.
+2026-12-09T10:03:54.9104351Z  - 'Object' is from 'dart:core'.
+2026-12-09T10:03:54.9104845Z       await preferences.setString('flowershop.categories', jsonEncode(categories.map((c) => c.toJson()).toList()));
+2026-12-09T10:03:54.9105418Z                                                                                           ^^^^^^
+2026-12-09T10:03:54.9105747Z Error: Compilation failed.
+2026-12-09T10:04:15.6454860Z Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag. See docs for more info: https://docs.flutter.dev/platform-integration/web/wasm
+2026-12-09T10:04:15.6460156Z Use --no-wasm-dry-run to disable these warnings.
+2026-12-09T10:04:15.6536110Z Target dart2js failed: Error: Failed to compile application for the Web.
+2026-12-09T10:04:15.6551128Z Compiling lib/main.dart for the Web...                             30.5s
+2026-12-09T10:04:15.6580190Z Error: Failed to compile application for the Web.
+2026-12-09T10:04:15.6668212Z ##[error]Process completed with exit code 1.
+2026-12-09T10:04:15.6737423Z ##[group]
