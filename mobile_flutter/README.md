@@ -9,7 +9,7 @@ Flutter stable 3.50.2 және Dart 3.8+ қолданыңыз. Жоба түбі
 ```bash
 cd mobile_flutter
 flutter pub get
-flutter analyze
+flutter analyze --no-fatal-infos
 flutter test
 flutter build web --release --base-href /flutter/
 ```
@@ -43,6 +43,8 @@ Android эмуляторындағы жергілікті API әдепкіде `
 Орындалған тексерістердің нақты нәтижелері негізгі репозиторийдегі `docs/results/labs9-11/` бумасында сақталады. Бастапқы кодтың болуы Android құрылғысында тест орындалғанын білдірмейді.
 
 `.github/workflows/mobile.yml` GitHub Actions ішінде Flutter 3.50.2 орнатып, `pub get`, `analyze`, `test --coverage`, `build web` кезеңдерін орындайды. Setup және artifact action нұсқалары commit SHA арқылы бекітілген. Нақты нәтижені репозиторийдің Actions бөлімінен және `flowershop-flutter-*` артефактінен қараңыз.
+
+Flutter 3.50 жүйесі `material.dart` және ескі localization экспорттары үшін ақпараттық deprecation хабарламаларын береді. Олар әзірше үйлесімді; `--no-fatal-infos` тек ақпараттық хабарламаларды өткізуге рұқсат береді. Талдаудағы қате мен warning, сәтсіз тест және жинақ қатесі CI-ді тоқтатады. `bash` режимі `pipefail` арқылы `tee` артындағы команданың қатесін сақтайды.
 
 ## Қолдану шектері
 
