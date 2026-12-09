@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1640" viewBox="0 0 2400 1640">
+<rect width="100%" height="100%" fill="white"/>
+<text x="548.0" y="106.8" font-family="Times New Roman" font-size="78" font-weight="700" fill="#202629">FlowerShop мобильді архитектурасы</text>
+<text x="884.0" y="178.1" font-family="Arial" font-size="36" font-weight="400" fill="#58646a">Presentation → Business Logic → Data</text>
+<rect x="100" y="280" width="1540" height="260" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="600.0" y="337.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">1. Presentation — интерфейс</text>
+<text x="711.0" y="389.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">main.dart · screens.dart</text>
+<text x="551.0" y="431.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Scaffold · NavigationBar · TextFormField · Card</text>
+<text x="545.0" y="473.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Басты бет · каталог · себет · профиль · әкімші</text>
+<rect x="100" y="680" width="1540" height="260" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="509.5" y="737.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">2. Business Logic — ережелер мен күй</text>
+<text x="714.5" y="789.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">store.dart · models.dart</text>
+<text x="493.0" y="831.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">ChangeNotifier · модельдер · валидация · себет есебі</text>
+<text x="485.0" y="873.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Күйдің өзгеруін UI-ға хабарлау; қате мен loading өңдеу</text>
+<rect x="100" y="1080" width="1540" height="260" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="591.0" y="1137.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">3. Data — дерекке қол жеткізу</text>
+<text x="676.0" y="1189.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">api.dart · SharedPreferences</text>
+<text x="489.5" y="1231.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">HTTP / JSON; жергілікті себет, таңдаулы, каталог кэші</text>
+<text x="563.5" y="1273.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Flutter токені жедел жадта; қайта кіру қажет</text>
+<polyline points="870,540 870,680" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="870,680 860.4307582495529,660.1901637482412 879.5692417504471,660.1901637482412" fill="#46544d"/>
+<polyline points="870,940 870,1080" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="870,1080 860.4307582495529,1060.190163748241 879.5692417504471,1060.190163748241" fill="#46544d"/>
+<rect x="1810" y="510" width="500" height="280" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1912.5" y="567.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">FastAPI сервері</text>
+<text x="2025.5" y="619.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">/api/*</text>
+<text x="1952.0" y="661.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Рөл · баға · қор</text>
+<text x="1978.5" y="703.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Транзакция</text>
+<rect x="1810" y="1030" width="500" height="230" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1998.5" y="1087.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">SQLite</text>
+<text x="1922.5" y="1139.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Каталог · тапсырыс</text>
+<text x="1941.0" y="1181.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Негізгі дерек көзі</text>
+<polyline points="1640,1205 1730,1205 1730,650 1810,650" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="1810,650 1790.190163748241,659.5692417504471 1790.190163748241,640.4307582495529" fill="#46544d"/>
+<text x="1690.0" y="417.6" font-family="Arial" font-size="30" font-weight="700" fill="#202629">REST</text>
+<polyline points="2060,790 2060,1030" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="2060,1030 2050.430758249553,1010.1901637482412 2069.569241750447,1010.1901637482412" fill="#46544d"/>
+<text x="1986.5" y="912.6" font-family="Arial" font-size="30" font-weight="700" fill="#202629">SQLModel</text>
+<text x="528.5" y="1468.5" font-family="Arial" font-size="31" font-weight="400" fill="#58646a">HTML мобильді прототипі — бөлек демонстрация: sessionStorage токені, localStorage себеті.</text>
+<text x="684.5" y="1523.5" font-family="Arial" font-size="31" font-weight="400" fill="#58646a">?demo=1 режимі нақты серверлік тапсырыс пен төлемді орындамайды.</text>
+</svg>

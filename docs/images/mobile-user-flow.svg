@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1460" viewBox="0 0 2400 1460">
+<rect width="100%" height="100%" fill="white"/>
+<text x="494.0" y="103.1" font-family="Times New Roman" font-size="74" font-weight="700" fill="#202629">FlowerShop мобильді пайдаланушы жолы</text>
+<text x="717.0" y="167.2" font-family="Arial" font-size="35" font-weight="400" fill="#58646a">Каталогты қарау → таңдау → тапсырыс беру → жеке тарих</text>
+<rect x="70" y="265" width="460" height="190" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="203.0" y="322.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Басты бет</text>
+<text x="162.5" y="374.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Ұсыныс және санат</text>
+<rect x="670" y="265" width="460" height="190" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="826.5" y="322.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Каталог</text>
+<text x="743.0" y="374.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Іздеу · сүзу · сұрыптау</text>
+<rect x="1270" y="265" width="460" height="190" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="1330.0" y="322.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Тауар карточкасы</text>
+<text x="1338.0" y="374.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Құрамы · баға · қалдық</text>
+<rect x="1870" y="265" width="460" height="190" rx="22" fill="#edf4ee" stroke="#698a74" stroke-width="2"/>
+<text x="2044.5" y="322.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Себет</text>
+<text x="1962.5" y="374.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Саны · жалпы сома</text>
+<polyline points="530,360 670,360" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="670,360 650.1901637482412,369.5692417504471 650.1901637482412,350.4307582495529" fill="#46544d"/>
+<polyline points="1130,360 1270,360" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="1270,360 1250.190163748241,369.5692417504471 1250.190163748241,350.4307582495529" fill="#46544d"/>
+<polyline points="1730,360 1870,360" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="1870,360 1850.190163748241,369.5692417504471 1850.190163748241,350.4307582495529" fill="#46544d"/>
+<rect x="1870" y="650" width="460" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1975.5" y="707.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Кіру / тіркелу</text>
+<text x="1987.5" y="759.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Email · құпиясөз</text>
+<rect x="1270" y="650" width="460" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1306.0" y="707.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Тапсырыс формасы</text>
+<text x="1387.5" y="759.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Алушы · жеткізу</text>
+<rect x="670" y="650" width="460" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="746.5" y="707.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Сервер растауы</text>
+<text x="725.0" y="759.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Нөмір · қорытынды сома</text>
+<rect x="70" y="650" width="460" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="142.0" y="707.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Профиль / тарих</text>
+<text x="173.5" y="759.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Өз тапсырыстары</text>
+<polyline points="2100,455 2100,650" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="2100,650 2090.430758249553,630.1901637482412 2109.569241750447,630.1901637482412" fill="#46544d"/>
+<polyline points="1870,745 1730,745" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="1730,745 1749.809836251759,735.4307582495529 1749.809836251759,754.5692417504471" fill="#46544d"/>
+<polyline points="1270,745 1130,745" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="1130,745 1149.809836251759,735.4307582495529 1149.809836251759,754.5692417504471" fill="#46544d"/>
+<polyline points="670,745 530,745" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="530,745 549.8098362517588,735.4307582495529 549.8098362517588,754.5692417504471" fill="#46544d"/>
+<text x="1986.0" y="561.7" font-family="Arial" font-size="29" font-weight="400" fill="#202629">Кіру қажет болса</text>
+<text x="1219.5" y="565.8" font-family="Arial" font-size="28" font-weight="400" fill="#58646a">Кірген пайдаланушы бірден формаға өтеді</text>
+<polyline points="1870,455 1800,455 1800,585 1500,585 1500,650" fill="none" stroke="#46544d" stroke-width="3"/>
+<polygon points="1500,650 1490.430758249553,630.1901637482412 1509.569241750447,630.1901637482412" fill="#46544d"/>
+<rect x="70" y="1085" width="640" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="227.0" y="1142.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Әкімші: тауарлар</text>
+<text x="194.0" y="1194.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Рөл бойынша қолжетімділік</text>
+<rect x="890" y="1085" width="640" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1093.5" y="1142.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Қосу / өңдеу</text>
+<text x="1038.5" y="1194.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Форма → тексеру → API</text>
+<rect x="1710" y="1085" width="620" height="190" rx="22" fill="#f2f4f5" stroke="#a5adb0" stroke-width="2"/>
+<text x="1879.0" y="1142.0" font-family="Arial" font-size="38" font-weight="700" fill="#202629">Жоюды растау</text>
+<text x="1835.0" y="1194.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Растау → DELETE → тізім</text>
+<polyline points="300,840 300,1085" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="300,1085 290.4307582495529,1065.190163748241 309.5692417504471,1065.190163748241" fill="#46544d"/>
+<text x="340.0" y="977.6" font-family="Arial" font-size="30" font-weight="700" fill="#202629">Тек admin</text>
+<polyline points="710,1180 890,1180" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="890,1180 870.1901637482412,1189.569241750447 870.1901637482412,1170.430758249553" fill="#46544d"/>
+<polyline points="390,1085 390,1010 2020,1010 2020,1085" fill="none" stroke="#46544d" stroke-width="5"/>
+<polygon points="2020,1085 2010.430758249553,1065.190163748241 2029.569241750447,1065.190163748241" fill="#46544d"/>
+<text x="1135.5" y="987.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Жою таңдалса</text>
+<text x="520.0" y="1377.6" font-family="Arial" font-size="30" font-weight="400" fill="#58646a">Қате немесе offline → түсінікті хабарлама; сервер растамаса, тапсырыс сәтті деп көрсетілмейді.</text>
+</svg>
