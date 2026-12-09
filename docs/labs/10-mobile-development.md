@@ -37,7 +37,9 @@ Widget құралдары: Scaffold, AppBar, NavigationBar, TextFormField, Eleva
 
 ## Орындау дәлелі
 
-Flutter клиентінің бес lib файлы және 28 unit/API/store/widget тестінің коды бар. SDK жүктелуі аяқталмағандықтан `flutter analyze`, `flutter test` және build әзірше орындалмаған. Кодтың болуы орындалу дәлелі ретінде көрсетілмейді. HTML мобильді прототипінің 25 Node business тесті бөлек орындалып, барлығы өтті; бұл Flutter widget тестінің нәтижесі емес.
+Flutter 3.50.2 CI қайта тексеруі сәтті аяқталды: статикалық талдау өтті, барлық 28 тест өтті (12 модель, 8 API, 4 store, 4 widget), Web release жинағы құрылды. Flutter 3.50 Material үйлесімділігіне қатысты info деңгейіндегі хабарламалар --no-fatal-infos арқылы тоқтатпайды; қателер, warnings және тест сәтсіздігі bash pipefail арқылы pipeline-ды тоқтатады. Нақты журнал: docs/results/labs9-11/flutter-ci-final.txt. CI: https://github.com/kenzebalnr-ux/FlowerShop/actions/runs/48279516344. Бұл CI-дегі Web build дәлелі; физикалық Android/iOS құрылғысы және желіні ажыратқан браузер сценарийі бөлек тексерілмеген.
+
+Алғашқы Flutter CI-де 12 тест өтті, үш файл Category импорт қақтығысынан компиляцияланбады. Импорт түзетілген екінші run-да статикалық талдау мен төрт widget тесті өтті, толық жиынтық 21 PASS / 7 FAIL болды: MockClient жауап fixture-лері қазақша мәтінді әдепкі Latin-1 кодтауымен жасаған. UTF-8 fixture түзетуінен кейін соңғы run 28/28 нәтижесін берді. Дәлелдер: flutter-ci-first-attempt.txt, flutter-ci-second-attempt.txt және соңғы CI журналы. HTML мобильді прототипінің 25 Node business тесті бөлек орындалып, барлығы өтті; бұл Flutter widget тестінің нәтижесі емес.
 
 HTML прототипі әдепкіде нақты `/api` маршруттарын пайдаланады. API токені `sessionStorage`, себет/таңдаулы/сүзгі `localStorage` ішінде. `?demo=1` анық белгіленген режимінде каталог, профиль және тапсырыс бөлек демо кілттермен жергілікті сақталады; құпиясөз сақталмайды және нақты серверлік тапсырыс жасалмайды.
 
