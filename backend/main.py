@@ -21,6 +21,7 @@ from .security import (bearer, current_user, hash_password, issue_session, publi
 from .seed import seed_database
 
 STATIC = Path(__file__).resolve().parents[1] / "frontend" / "static"
+MOBILE = Path(__file__).resolve().parents[1] / "frontend" / "mobile"
 
 
 def calculate_totals(subtotal: int, delivery_method: str, promo_code: str = "") -> dict:
@@ -290,6 +291,16 @@ def create_app(database_url: str | None = None, seed: bool = True) -> FastAPI:
     application.include_router(api)
     if STATIC.exists():
         application.mount("/static", StaticFiles(directory=STATIC), name="static")
+    application.mount("/mobile/assets", StaticFiles(directory=MOBILE / "assets", check_dir=False),
+                      name="mobile-assets")
+
+    @application.get("/mobile", include_in_schema=False)
+    @application.get("/mobile/", include_in_schema=False)
+    def mobile_storefront():
+        index = MOBILE / "index.html"
+        if not index.exists():
+            raise HTTPException(404, "Мобильді интерфейс әлі дайын емес.")
+        return FileResponse(index)
 
     @application.get("/", include_in_schema=False)
     def storefront():
